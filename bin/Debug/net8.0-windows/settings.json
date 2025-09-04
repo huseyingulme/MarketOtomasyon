@@ -1,0 +1,11 @@
+﻿{
+  "CompanyName": "Market Otomasyon",
+  "CompanyAddress": "",
+  "CompanyPhone": "",
+  "ReceiptWidth": 60,
+  "ReceiptFontSize": 10,
+  "AutoPrintReceipt": true,
+  "ShowStockWarnings": true,
+  "AutoBackup": true,
+  "BackupFrequency": "Daily"
+}

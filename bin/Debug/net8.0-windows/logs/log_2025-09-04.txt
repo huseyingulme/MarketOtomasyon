@@ -1,0 +1,62 @@
+[2025-09-04 08:08:42] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 08:32:33] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:13:50] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:13:50] [Error] [User:] Giriş sırasında hata: '0' değeri 'FillWeight' için geçerli değil. 'FillWeight', 0 değerinden büyük olmalıdır. (Parameter 'value')
+Actual value was 0.
+[2025-09-04 09:13:59] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 09:15:15] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:15:44] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 09:16:51] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:29:42] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:38:42] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:39:40] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 09:49:02] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 09:49:42] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 09:54:19] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 09:59:49] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:00:12] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:11:36] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:11:56] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:12:16] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:18:25] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:18:48] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:09] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:21:19] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:29] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:30] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:30] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:30] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:30] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:21:30] [Error] [User:2] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:25:06] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:25:19] [Error] [User:1] Satış oluşturma hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 10:38:55] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:40:34] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:41:18] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-04 10:41:25] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:47:23] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:48:03] [Info] [User:] Fiş yazdırıldı: F202509040004
+[2025-09-04 10:48:03] [Info] [User:] Fiş yazdırıldı: F202509040004
+[2025-09-04 10:50:48] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:51:07] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:55:37] [Info] [User:2] Başarılı giriş: k
+[2025-09-04 10:56:11] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:57:49] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 10:58:31] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-04 10:58:37] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-09-04 10:58:48] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-04 11:14:13] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 11:53:53] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 11:54:12] [Info] [User:] Rapor yazdırıldı: Günlük Satış Raporu - 04.09.2025
+[2025-09-04 13:51:49] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-04 13:51:54] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 13:52:12] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-04 13:52:22] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-09-04 15:04:38] [Info] [User:1] Başarılı giriş: a
+[2025-09-04 15:04:52] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-04 15:05:03] [Info] [User:] Yeni kullanıcı eklendi: admin
+[2025-09-04 15:05:08] [Error] [User:] Kullanıcı silme hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 15:05:11] [Error] [User:] Kullanıcı silme hatası: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-09-04 15:05:16] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-04 15:05:21] [Info] [User:3] Başarılı giriş: admin
+[2025-09-04 15:07:04] [Info] [User:3] Başarılı giriş: admin

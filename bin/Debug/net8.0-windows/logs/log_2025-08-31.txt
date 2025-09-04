@@ -1,0 +1,39 @@
+[2025-08-31 00:11:28] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-08-31 00:11:31] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 00:12:15] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-08-31 00:12:19] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-08-31 13:49:24] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 13:51:23] [Info] [User:] Sistem ayarları sıfırlandı
+[2025-08-31 13:51:24] [Info] [User:] Sistem ayarları güncellendi
+[2025-08-31 13:51:25] [Info] [User:] Veritabanı yedeklendi: C:\Users\husey\Desktop\MarketOtomasyon\bin\Debug\net8.0-windows\backups\MarketOtomasyon_Backup_20250831_135125.db
+[2025-08-31 14:04:59] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:05:02] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-31 14:05:04] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:05:16] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-31 14:05:22] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 14:05:22] [Error] [User:] Dashboard yüklenirken hata: Invalid column name 'ChangeAmount'.
+Invalid column name 'IsActive'.
+Invalid column name 'PaidAmount'.
+Invalid column name 'PaymentMethod'.
+[2025-08-31 14:06:17] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:11:10] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 14:11:10] [Error] [User:] Dashboard yüklenirken hata: Invalid column name 'ChangeAmount'.
+Invalid column name 'IsActive'.
+Invalid column name 'PaidAmount'.
+Invalid column name 'PaymentMethod'.
+[2025-08-31 14:11:30] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:19:07] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 14:19:25] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:25:58] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 14:26:13] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:26:15] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-31 14:26:19] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 14:26:37] [Activity] [User:2] Satış tamamlandı - Nakit - Toplam: ₺129,80
+[2025-08-31 14:42:31] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 14:42:31] [Error] [User:] Dashboard yüklenirken hata: Invalid column name 'CustomerId'.
+[2025-08-31 15:33:18] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-31 15:33:21] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-31 15:33:27] [Info] [User:1] Başarılı giriş: admin
+[2025-08-31 15:33:27] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.

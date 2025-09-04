@@ -1,0 +1,130 @@
+[2025-09-01 08:55:59] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-09-01 09:03:21] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 09:03:21] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 10:53:09] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 10:53:09] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 10:58:55] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 10:58:55] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:05:21] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 11:05:21] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:05:47] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 11:05:47] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:10:33] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 11:10:33] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:10:33] [Error] [User:] Kart istatistikleri güncellenirken hata: Invalid object name 'Cards'.
+[2025-09-01 11:17:56] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 11:17:56] [Error] [User:] Kart verileri yüklenirken hata: Invalid object name 'Cards'.
+[2025-09-01 11:17:57] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:17:57] [Error] [User:] Kart istatistikleri güncellenirken hata: Invalid object name 'Cards'.
+[2025-09-01 11:56:45] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 11:56:45] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 11:56:45] [Error] [User:] Kart istatistikleri güncellenirken hata: Invalid object name 'Cards'.
+[2025-09-01 12:06:10] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 12:06:10] [Error] [User:] Kart istatistikleri güncellenirken hata: Invalid object name 'Cards'.
+[2025-09-01 12:06:10] [Error] [User:] Dashboard istatistikleri alınırken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 12:06:11] [Error] [User:] Kart istatistikleri güncellenirken hata: Invalid object name 'Cards'.
+[2025-09-01 12:36:14] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 12:36:31] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 12:50:35] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 12:51:06] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:02:30] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:02:52] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:10:50] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:11:41] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:11:49] [Error] [User:] Günlük satış raporu oluşturulurken hata: Invalid column name 'CardAmount'.
+Invalid column name 'CardId'.
+Invalid column name 'CreatedAt'.
+Invalid column name 'CustomerId'.
+Invalid column name 'UpdatedAt'.
+[2025-09-01 13:11:53] [Info] [User:] Rapor yazdırıldı: Günlük Satış Raporu - 01.09.2025
+[2025-09-01 13:12:32] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:16:09] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:16:17] [Info] [User:1] Kullanıcı çıkış yaptı: admin
+[2025-09-01 13:20:45] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:21:02] [Error] [User:] Stok hareketleri yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 13:21:05] [Error] [User:] Ürün listesi yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 13:21:20] [Error] [User:] Stok hareketleri yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 13:21:24] [Error] [User:] Ürün listesi yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 13:29:14] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 13:30:19] [Info] [User:1] Kullanıcı çıkış yaptı: admin
+[2025-09-01 13:42:27] [Warning] [User:] Başarısız giriş denemesi: addmin
+[2025-09-01 13:42:32] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 14:03:55] [Info] [User:1] Başarılı giriş: ADMİN
+[2025-09-01 14:05:10] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 14:05:13] [Error] [User:] Stok hareketleri yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 14:05:14] [Error] [User:] Ürün listesi yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 14:06:04] [Error] [User:] Stok hareketleri yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 14:06:06] [Error] [User:] Ürün listesi yükleme hatası: Invalid column name 'ImagePath'.
+Invalid column name 'Weight'.
+[2025-09-01 15:02:20] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:04:04] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:11:12] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:12:48] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:13:32] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:13:50] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:16:39] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:24:26] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-01 15:24:30] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-01 15:27:11] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-01 15:27:14] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:27:24] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-01 15:27:29] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-09-01 15:34:22] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:36:29] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 15:53:19] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:02:23] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:14:54] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:20:35] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:26:52] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:30:46] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:33:56] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:36:39] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:40:09] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:45:56] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:46:29] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:50:34] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 16:52:17] [Info] [User:] Stok hareketi eklendi: Ekmek - Adjustment - 1000
+[2025-09-01 16:52:37] [Info] [User:] Rapor yazdırıldı: Stok Hareket Raporu - 31.08.2025 - 01.09.2025
+[2025-09-01 16:57:41] [Info] [User:1] Başarılı giriş: admin
+[2025-09-01 17:01:12] [Info] [User:1] Başarılı giriş: admin

@@ -1,0 +1,90 @@
+[2025-09-02 08:20:46] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:24:24] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:30:50] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:31:25] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:32:55] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:33:24] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:36:09] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:38:43] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:45:10] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:47:33] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:50:13] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:51:56] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:52:10] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:55:20] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 08:57:29] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 09:06:12] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 09:21:02] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-02 09:21:08] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-02 09:21:11] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:00:05] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-02 10:00:08] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-02 10:00:12] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:00:18] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-02 10:00:29] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-09-02 10:04:24] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:06:53] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:12:11] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:23:28] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:25:19] [Info] [User:1] Başarılı giriş: admin
+[2025-09-02 10:25:38] [Info] [User:] Kullanıcı güncellendi: a
+[2025-09-02 10:25:42] [Info] [User:1] Kullanıcı çıkış yaptı: admin
+[2025-09-02 10:25:47] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 10:25:58] [Info] [User:] Kullanıcı güncellendi: k
+[2025-09-02 10:26:02] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-02 10:26:10] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 10:26:18] [Info] [User:] Kullanıcı güncellendi: k
+[2025-09-02 10:26:29] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 10:40:13] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 10:42:59] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 10:51:38] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:01:51] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:02:32] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-02 11:02:39] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:09:37] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:12:41] [Info] [User:] Stok hareketi eklendi: Elma - Exit - 10
+[2025-09-02 11:19:33] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:27:18] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:30:59] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:42:48] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:50:06] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 11:56:04] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 12:01:29] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 12:32:48] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 12:41:26] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 12:57:21] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:08:24] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:15:32] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:17:55] [Info] [User:] Stok hareketi eklendi: ekmek - Adjustment - 5
+[2025-09-02 13:29:13] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:29:35] [Error] [User:] Ürün listesi yükleme hatası: Object reference not set to an instance of an object.
+[2025-09-02 13:38:18] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:38:49] [Activity] [User:1] Kart durumu değiştirildi: 9876********7654 -> pasif
+[2025-09-02 13:58:18] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 13:59:00] [Info] [User:] Kart aktifleştirildi: 9876543210987654
+[2025-09-02 14:05:02] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 14:09:33] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 14:16:50] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 14:17:33] [Info] [User:] Yeni kart kaydedildi: 0123456
+[2025-09-02 14:29:05] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 14:29:13] [Info] [User:] Kart silindi: 9876543210987654
+[2025-09-02 14:29:25] [Info] [User:] Kart silindi: 1234567890123456
+[2025-09-02 14:29:29] [Error] [User:] Kart hareketleri yükleme hatası: Unable to cast object of type '<>f__AnonymousType0`2[System.Int32,System.String]' to type 'System.Int32'.
+[2025-09-02 14:30:49] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 14:31:21] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-09-02 14:31:27] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-09-02 15:15:03] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-09-02 15:15:09] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 15:20:50] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 15:33:00] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 15:33:59] [Info] [User:] Sistem ayarları güncellendi
+[2025-09-02 15:39:11] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 15:54:04] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 15:59:42] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 16:04:37] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 16:10:51] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 16:11:31] [Info] [User:] Fiş yazdırıldı: F202509020001
+[2025-09-02 16:18:40] [Info] [User:2] Başarılı giriş: k
+[2025-09-02 16:18:57] [Info] [User:1] Başarılı giriş: a
+[2025-09-02 16:19:12] [Info] [User:1] Kullanıcı çıkış yaptı: a
+[2025-09-02 16:43:09] [Info] [User:2] Başarılı giriş: k

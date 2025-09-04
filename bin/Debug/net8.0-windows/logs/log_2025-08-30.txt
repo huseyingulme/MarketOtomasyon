@@ -1,0 +1,39 @@
+[2025-08-30 18:04:00] [Info] [User:1] Admin kullanıcısı oluşturuldu
+[2025-08-30 18:04:00] [Info] [User:] Örnek ürünler oluşturuldu
+[2025-08-30 18:09:32] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-08-30 18:09:37] [Warning] [User:] Başarısız giriş denemesi: admin
+[2025-08-30 18:12:48] [Info] [User:1] Admin kullanıcısı oluşturuldu
+[2025-08-30 18:12:48] [Info] [User:] Örnek ürünler oluşturuldu
+[2025-08-30 18:12:55] [Info] [User:1] Kullanıcı giriş yaptı: admin
+[2025-08-30 18:13:16] [Info] [User:] Yeni kullanıcı eklendi: huseyin
+[2025-08-30 18:13:38] [Info] [User:] Yeni ürün eklendi: su
+[2025-08-30 18:14:12] [Info] [User:2] Kullanıcı giriş yaptı: huseyin
+[2025-08-30 19:17:42] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:10:32] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:10:34] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-30 21:10:47] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:10:52] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-30 21:10:56] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:10:56] [Error] [User:] Dashboard yüklenirken hata: SQLite Error 1: 'no such column: s.CustomerId'.
+[2025-08-30 21:10:59] [Error] [User:] Ürünler yüklenirken hata: SQLite Error 1: 'no such table: Categories'.
+[2025-08-30 21:11:02] [Error] [User:] Kategoriler yüklenirken hata: SQLite Error 1: 'no such table: Categories'.
+[2025-08-30 21:11:30] [Info] [User:] Kullanıcı silindi: huseyin
+[2025-08-30 21:23:34] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:23:44] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-30 21:23:47] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 21:23:49] [Error] [User:] Giriş sırasında hata: Object reference not set to an instance of an object.
+[2025-08-30 21:24:04] [Info] [User:3] Başarılı giriş: kasiyer
+[2025-08-30 21:25:01] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 23:42:15] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 23:42:15] [Error] [User:] Dashboard yüklenirken hata: SQLite Error 1: 'no such column: s.CustomerId'.
+[2025-08-30 23:42:18] [Error] [User:] Ürünler yüklenirken hata: SQLite Error 1: 'no such table: Categories'.
+[2025-08-30 23:42:21] [Error] [User:] Kategoriler yüklenirken hata: SQLite Error 1: 'no such table: Categories'.
+[2025-08-30 23:42:53] [Error] [User:] Ürün kaydedilirken hata: An error occurred while saving the entity changes. See the inner exception for details.
+[2025-08-30 23:42:56] [Error] [User:] Ürünler yüklenirken hata: SQLite Error 1: 'no such table: Categories'.
+[2025-08-30 23:50:01] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 23:50:33] [Info] [User:2] Başarılı giriş: kasiyer
+[2025-08-30 23:51:41] [Info] [User:1] Başarılı giriş: admin
+[2025-08-30 23:52:06] [Info] [User:] Kullanıcı güncellendi: admin
+[2025-08-30 23:52:12] [Info] [User:] Kullanıcı güncellendi: kasiyer
+[2025-08-30 23:52:27] [Info] [User:] Veritabanı yedeklendi: C:\Users\husey\Desktop\MarketOtomasyon\bin\Debug\net8.0-windows\backups\MarketOtomasyon_Backup_20250830_235227.db
+[2025-08-30 23:56:41] [Info] [User:1] Başarılı giriş: admin
